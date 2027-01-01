@@ -1,10 +1,10 @@
 {
   "schema_version": "0.1.0",
-  "generated_at": "2027-01-01T08:17:10.720Z",
+  "generated_at": "2027-01-01T20:51:42.292Z",
   "forecasts": [
     {
       "id": "OFH-2027-01-01",
-      "generated_at": "2027-01-01T08:17:10.720Z",
+      "generated_at": "2027-01-01T20:51:42.292Z",
       "forecast_date": "2027-01-01",
       "mode": "reference",
       "status": "unverified_reference_forecast",
